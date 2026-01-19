@@ -38,11 +38,9 @@
         <h2>Zasoby Multimedialne</h2>
         <div class="media-content">
           <div class="media-item">
-            <p>Zdjęcie statyczne (sample.png):</p>
             <img src="/sample.png" alt="Sztuczne dane graficzne" class="responsive-img">
           </div>
           <div class="media-item">
-            <p>Odtwarzacz Audio (sample.mp3):</p>
             <audio controls class="full-width-audio">
               <source src="/sample.mp3" type="audio/mpeg">
               Twoja przeglądarka nie obsługuje elementu audio.
@@ -54,7 +52,7 @@
       <section class="card form-section">
         <h2>Interakcja z Botem</h2>
         <div class="input-group">
-          <label for="test-input">Pole tekstowe (test send_keys):</label>
+          <label for="test-input">Pole tekstowe:</label>
           <input type="text" id="test-input" placeholder="Wpisz cokolwiek..." v-model="formText">
           <button id="test-button" @click="formSubmitted = true">Kliknij mnie</button>
           <p v-if="formSubmitted" id="success-msg">Działanie wykonane poprawnie!</p>
