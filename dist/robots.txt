@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+# Witajcie studenci! Ten serwis jest przeznaczony do nauki web scrapingu.
+# Prosimy o ustawienie opóźnienia (delay) na 1 sekundę między zapytaniami.
+Crawl-delay: 1
